@@ -1,1 +1,1 @@
-{"base": "19b24002c3", "parent": "debian/rolling/ament_cmake_clang_tidy", "previous": "c3ad96a0fd", "trim": "", "trimbase": ""}
+{"base": "21ec727eed", "parent": "debian/rolling/ament_cmake_clang_tidy", "previous": "ca888469e1", "trim": "", "trimbase": ""}
