@@ -2,6 +2,9 @@
 Changelog for package ament_clang_tidy
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+0.22.0 (2026-12-11)
+-------------------
+
 0.21.4 (2026-10-22)
 -------------------
 * Fix unit test source detection on Windows (`#593 <https://github.com/ament/ament_lint//issues/593>`_)
